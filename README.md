@@ -23,14 +23,8 @@ The Kids First DRC is a collaborative, pediatric research effort with the goal o
 
 For more information, visit https://www.kidsfirstdrc.org or read our [2026 *Perspectives* manuscript in AJHG](https://www.cell.com/ajhg/fulltext/S0002-9297(26)00276-4).
 
-___About the Kids First Working Group:___ The Gabriella Miller Kids First Pediatric Research Program was initiated in response to the 2014 Gabriella Miller Kids First Research Act. The program is overseen by the Kids First Working Group and Leadership Team with input from external scientific advisors. The four institutes that lead the Kids First Working Group are:
-<ul>
-<li>Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD)</li>
-<li>National Cancer Institute (NCI)</li>
-<li>National Human Genome Institute (NHGRI)</li>
-<li>National Heart, Lung and Blood Institute (NHLBI)</li>
-</ul>
-
-For a full list of Working Group members, visit https://commonfund.nih.gov/kidsfirst/members.
+___About the Gabriella Miller Kids First Pediatric Research Program (Kids First):___ The Gabriella Miller Kids First Pediatric Research Program was initiated in response to the 2014 Gabriella Miller Kids First Research Act. The goal of the Gabriella Miller Kids First Pediatric Research Program (Kids First) is to help researchers uncover new insights into the biology of childhood cancer and congenital anomalies, including the discovery of shared genetic pathways between these disorders. Kids First is achieving this goal through two initiatives: 1) identifying children with childhood cancer and structural birth defects and their families for whole genome sequencing performed by the Kids First sequencing centers 2) developing the Gabriella Miller Kids First Data Resource, a large-scale database of clinical and genetic data from patients with childhood cancers and congenital anomalies and their families.
+ 
+For more program information, visit Gabriella Miller Kids First Pediatric Research Program (Kids First) | NIH Common Fund
 
 ___About the National Institutes of Health (NIH):___ NIH, the nation's medical research agency, includes 27 Institutes and Centers and is a component of the U.S. Department of Health and Human Services. NIH is the primary federal agency conducting and supporting basic, clinical, and translational medical research, and is investigating the causes, treatments, and cures for both common and rare diseases. For more information about NIH and its programs, visit https://www.nih.gov.
